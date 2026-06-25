@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>BreathScape — Guided Breathing</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='none' stroke='%236c5ce7' stroke-width='2'/></svg>" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="particle-canvas"></canvas>
+    <div class="overlay">
+      <header>
+        <h1>BreathScape</h1>
+        <p class="subtitle">4-7-8 breathing guide</p>
+      </header>
+      <main>
+        <div class="breath-circle-container">
+          <canvas id="breath-canvas"></canvas>
+          <div class="phase-label" id="phase-label">Inhale</div>
+          <div class="timer-display" id="timer-display">0</div>
+        </div>
+        <div class="session-tracker">
+          <span>Breaths completed: </span>
+          <span id="breath-count">0</span>
+        </div>
+        <div class="controls">
+          <button id="start-btn" class="btn primary">Begin Session</button>
+          <button id="reset-btn" class="btn secondary">Reset</button>
+        </div>
+      </main>
+      <footer>
+        <div class="quality-badge" id="quality-badge">HD</div>
+        <div class="fps-display" id="fps-display">-- FPS</div>
+      </footer>
+    </div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
